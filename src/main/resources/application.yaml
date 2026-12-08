@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: clean-code
+  datasource:
+    url: jdbc:h2:mem:clean-db
+    username: clean-service
+  h2:
+    console:
+      enabled: true
